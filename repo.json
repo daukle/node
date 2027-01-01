@@ -1,0 +1,5 @@
+{
+  "format": 4,
+  "name": "node",
+  "description": "The node toolchain for daukle: provisions a Node runtime and drives npm in managed mode."
+}
