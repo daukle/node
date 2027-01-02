@@ -1,5 +1,18 @@
 {
   "format": 4,
   "name": "node",
-  "description": "The node toolchain for daukle: provisions a Node runtime and drives npm in managed mode."
+  "description": "The node toolchain for daukle: provisions a Node runtime and drives npm in managed mode.",
+  "dependencies": [
+    {
+      "id": "git:57931c9b1950e79295f913e3f8f2da6a6693cef3",
+      "at": [
+        {
+          "url": "https://github.com/daukle/daukle.git",
+          "number": "github:1351671866"
+        }
+      ],
+      "commit": "6d5d9225f7b66c1d61333b525fa393d0eb1cd9c5",
+      "path": "siblings/daukle"
+    }
+  ]
 }

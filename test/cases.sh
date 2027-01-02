@@ -15,16 +15,16 @@ work="$root/test/.work"
 daukle=${DAUKLE:-}
 if [ -z "$daukle" ]; then
   for candidate in \
-    "$root/.daukle/build/daukle" \
-    "$root/.daukle/build/daukle.exe" \
-    "$root/.daukle/build/Release/daukle.exe" \
-    "$root/.daukle/build/Debug/daukle.exe"
+    "$root/siblings/daukle/build/daukle" \
+    "$root/siblings/daukle/build/daukle.exe" \
+    "$root/siblings/daukle/build/Release/daukle.exe" \
+    "$root/siblings/daukle/build/Debug/daukle.exe"
   do
     [ -x "$candidate" ] && daukle=$candidate && break
   done
 fi
 if [ -z "$daukle" ] || [ ! -x "$daukle" ]; then
-  echo "no daukle binary: set DAUKLE, or check out daukle/daukle into .daukle and build it" >&2
+  echo "no daukle binary: set DAUKLE, or check out daukle/daukle into siblings/daukle and build it" >&2
   exit 1
 fi
 
