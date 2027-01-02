@@ -99,11 +99,14 @@
           },
           "run": [
             "sh",
-            "siblings/daukle/tools/run-examples.sh",
-            "."
+            "-c",
+            "GITHUB_TOKEN=$NAULA_CI_LOGIN exec sh \"$1\" .",
+            "sh",
+            "siblings/daukle/tools/run-examples.sh"
           ]
         }
-      ]
+      ],
+      "login": "read"
     }
   }
 }

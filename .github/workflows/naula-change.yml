@@ -207,4 +207,6 @@ jobs:
           "$RUNNER_TEMP/naula/build/bin/naula" ci fetch test
       - name: Run the job
         timeout-minutes: 60
+        env:
+          NAULA_CI_LOGIN: ${{ github.token }}
         run: '"$RUNNER_TEMP/naula/build/bin/naula" ci run test --offline'
